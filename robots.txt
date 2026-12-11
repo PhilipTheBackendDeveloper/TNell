@@ -1,0 +1,6 @@
+# TNell Wall Frames — Preview / Production robots configuration
+# Update Sitemap URL once official domain is confirmed by TNell management.
+User-agent: *
+Disallow: /enquiry-list.html
+Disallow: /coming-soon.html
+Disallow: /404.html

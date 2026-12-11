@@ -1,0 +1,885 @@
+/* TNell Wall Frames — Design Tokens & Native Component Extensions
+   Preserves Artwork Johnston editorial CSS architecture while applying
+   TNell's Gallery Ivory, Studio Black, Warm Sand, Champagne Gold, and Natural Walnut palette. */
+
+:root {
+  --tnell-ivory: #F7F4EE;
+  --tnell-black: #171717;
+  --tnell-sand: #D7C5AF;
+  --tnell-gold: #B49A65;
+  --tnell-walnut: #795D46;
+  --tnell-white: #FFFFFF;
+
+  --black: #171717;
+  --gray: #5C544B;
+  --white: #FFFFFF;
+  --background-color: #F7F4EE;
+  --background-color-dark: #171717;
+  --surface-color: #EFEAE0;
+  --surface-raised: #FFFFFF;
+  --surface-muted: #E6DFD3;
+  --text-color: #171717;
+  --color-accent: #B49A65;
+  --color-accent-ink: #795D46;
+  --art-accent: #795D46;
+  --art-line: #D7C5AF;
+  --art-muted: #5C544B;
+  --art-ink: #171717;
+  --art-sage: #DFE2D5;
+  --art-lilac: #E3DDD8;
+  --art-peach: #E8D5C4;
+  --art-sand: #D7C5AF;
+  --art-rose: #E7D4CF;
+  --menu-background: #171717;
+  --menu-foreground: #F7F4EE;
+
+  --font-family-default: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-family-secondary: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+}
+
+html[data-theme="dark"] {
+  --black: #F7F4EE;
+  --gray: #C8BFB3;
+  --white: #21201D;
+  --background-color: #171717;
+  --background-color-dark: #171717;
+  --text-color: #F7F4EE;
+  --surface-color: #21201D;
+  --surface-raised: #2A2824;
+  --surface-muted: #322F2A;
+  --color-accent: #B49A65;
+  --art-accent: #D7C5AF;
+  --art-line: #3C3832;
+  --art-muted: #C8BFB3;
+  --art-ink: #F7F4EE;
+  --art-sage: #2E3028;
+  --art-lilac: #2F2C2B;
+  --art-peach: #3B3028;
+  --art-sand: #352F27;
+  --art-rose: #3A2E2B;
+  --menu-background: #171717;
+  --menu-foreground: #F7F4EE;
+}
+
+/* Focus visibility (WCAG 2.2 AA) */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--tnell-gold);
+  outline-offset: 3px;
+}
+
+/* Masthead Brand Wordmark (Preview Concept Wordmark) */
+.site-masthead__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.tnell-brand-mark {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  color: currentColor;
+}
+
+.tnell-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 0.95;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.tnell-brand-sub {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  opacity: 0.78;
+  margin-top: 3px;
+}
+
+/* Keep masthead navigation crisp on a single line */
+.site-masthead__nav a,
+.site-masthead__status {
+  white-space: nowrap;
+}
+
+.site-masthead__nav {
+  gap: clamp(14px, 1.5vw, 24px);
+}
+
+/* Status pill dot in Champagne Gold */
+.site-masthead__status::before {
+  background-color: var(--tnell-gold);
+}
+
+/* Enquiry counter badge in masthead (masthead bar is always dark surface in Johnston) */
+.tnell-masthead-enquiry {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(247, 244, 238, 0.34);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #F7F4EE;
+  background: transparent;
+  transition: border-color var(--t-base), background-color var(--t-base);
+}
+
+.tnell-masthead-enquiry:hover {
+  border-color: var(--tnell-gold);
+}
+
+.tnell-enquiry-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background-color: var(--tnell-gold);
+  color: #171717;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+@media (max-width: 1023px) {
+  .tnell-masthead-enquiry__label {
+    display: none;
+  }
+}
+
+/* Hero CTAs & Promise Strip */
+.feature-slider__content {
+  padding-bottom: clamp(48px, 6.5vh, 80px) !important;
+}
+
+.feature-slider__detail {
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.tnell-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin-top: 16px;
+}
+
+.tnell-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 20px;
+  border-radius: 999px;
+  background-color: var(--tnell-gold);
+  color: #171717;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid var(--tnell-gold);
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.tnell-btn-primary:hover {
+  background-color: var(--tnell-ivory);
+  color: #171717;
+  border-color: var(--tnell-ivory);
+}
+
+.tnell-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background-color: rgba(23, 23, 23, 0.55);
+  color: #F7F4EE;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid rgba(247, 244, 238, 0.48);
+  backdrop-filter: blur(6px);
+  cursor: pointer;
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.tnell-btn-secondary:hover {
+  border-color: var(--tnell-gold);
+  background-color: rgba(23, 23, 23, 0.85);
+}
+
+.tnell-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-color);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid var(--art-line);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.tnell-btn-outline:hover {
+  border-color: var(--tnell-gold);
+  background-color: var(--surface-color);
+}
+
+.tnell-btn-solid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 24px;
+  border-radius: 999px;
+  background-color: var(--text-color);
+  color: var(--background-color);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid var(--text-color);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.tnell-btn-solid:hover {
+  background-color: var(--tnell-gold);
+  border-color: var(--tnell-gold);
+  color: #171717;
+}
+
+/* Promise Band (DESIGN · FRAME · INSTALL) */
+.tnell-promise-band {
+  border-top: 1px solid var(--art-line);
+  border-bottom: 1px solid var(--art-line);
+  background-color: var(--surface-color);
+  padding: clamp(24px, 3vw, 38px) 0;
+}
+
+.tnell-promise-band__inner {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 767px) {
+  .tnell-promise-band__inner {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+.tnell-promise-band__step {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tnell-promise-band__kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--art-accent);
+}
+
+.tnell-promise-band__title {
+  font-family: var(--font-family-secondary);
+  font-size: clamp(24px, 2.2vw, 32px);
+  font-weight: 500;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.tnell-promise-band__desc {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--art-muted);
+  margin: 0;
+}
+
+/* Concept Imagery Disclosure Badge */
+.tnell-concept-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--art-line);
+  background-color: var(--surface-raised);
+  color: var(--art-muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Interactive Before / After Comparison */
+.tnell-transform-section {
+  padding: clamp(64px, 7vw, 112px) 0;
+  border-top: 1px solid var(--art-line);
+}
+
+.tnell-transform-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: clamp(28px, 4vw, 48px);
+}
+
+.tnell-transform-title {
+  font-size: clamp(34px, 4.5vw, 62px);
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+  margin: 8px 0 0;
+}
+
+.tnell-transform-intro {
+  max-width: 440px;
+  color: var(--art-muted);
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.tnell-before-after {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: 680px;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid var(--art-line);
+  background-color: var(--surface-color);
+  user-select: none;
+  touch-action: pan-y;
+  --split: 52%;
+}
+
+.tnell-before-after__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+
+.tnell-before-after__after {
+  clip-path: inset(0 calc(100% - var(--split)) 0 0);
+}
+
+.tnell-before-after__divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--split);
+  width: 2px;
+  background-color: var(--tnell-ivory);
+  box-shadow: 0 0 0 1px rgba(23, 23, 23, 0.35);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.tnell-before-after__handle {
+  position: absolute;
+  top: 50%;
+  left: var(--split);
+  transform: translate(-50%, -50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  background-color: #171717;
+  color: #F7F4EE;
+  border: 2px solid var(--tnell-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: ew-resize;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.tnell-before-after__tag {
+  position: absolute;
+  bottom: 16px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(23, 23, 23, 0.78);
+  color: #F7F4EE;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
+.tnell-before-after__tag--before {
+  right: 16px;
+}
+
+.tnell-before-after__tag--after {
+  left: 16px;
+}
+
+.tnell-before-after__range {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: ew-resize;
+  margin: 0;
+}
+
+.tnell-transform-caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+  font-size: 13px;
+  color: var(--art-muted);
+}
+
+/* Filter Bar & Catalogue Grid */
+.tnell-filter-panel {
+  padding: 28px 0 36px;
+  border-bottom: 1px solid var(--art-line);
+}
+
+.tnell-filter-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px 24px;
+  margin-bottom: 20px;
+}
+
+.tnell-filter-group__label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--art-accent);
+  margin-bottom: 10px;
+}
+
+.tnell-filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tnell-filter-pill {
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--art-line);
+  background: transparent;
+  color: var(--text-color);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.tnell-filter-pill:hover {
+  border-color: var(--tnell-gold);
+}
+
+.tnell-filter-pill[aria-pressed="true"] {
+  background-color: var(--tnell-gold);
+  border-color: var(--tnell-gold);
+  color: #171717;
+}
+
+.tnell-filter-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--art-line);
+}
+
+.tnell-catalogue-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(22px, 2.5vw, 36px);
+  padding: clamp(32px, 4vw, 56px) 0;
+}
+
+@media (max-width: 1023px) {
+  .tnell-catalogue-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 639px) {
+  .tnell-catalogue-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tnell-product-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--art-line);
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: var(--surface-raised);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.tnell-product-card:hover {
+  border-color: var(--tnell-gold);
+}
+
+.tnell-product-card__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--surface-color);
+}
+
+.tnell-product-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.55s var(--t-smooth);
+}
+
+.tnell-product-card:hover .tnell-product-card__img {
+  transform: scale(1.03);
+}
+
+.tnell-product-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+  gap: 10px;
+}
+
+.tnell-product-card__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--art-accent);
+}
+
+.tnell-product-card__title {
+  font-size: clamp(20px, 1.8vw, 25px);
+  line-height: 1.15;
+  margin: 0;
+}
+
+.tnell-product-card__title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.tnell-product-card__desc {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--art-muted);
+  margin: 0;
+}
+
+.tnell-product-card__specs {
+  font-size: 12px;
+  color: var(--art-muted);
+  padding-top: 8px;
+  border-top: 1px solid var(--art-line);
+  margin-top: auto;
+}
+
+.tnell-product-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* Form Validation & Feedback */
+.tnell-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+@media (max-width: 767px) {
+  .tnell-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tnell-form-full {
+  grid-column: 1 / -1;
+}
+
+.tnell-field-error {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #B42318;
+}
+
+html[data-theme="dark"] .tnell-field-error {
+  color: #FCA5A5;
+}
+
+.tnell-status-banner {
+  padding: 14px 18px;
+  border-radius: 10px;
+  border: 1px solid var(--art-line);
+  background-color: var(--surface-color);
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 16px;
+}
+
+.tnell-status-banner--error {
+  border-color: #B42318;
+}
+
+.tnell-status-banner--success {
+  border-color: var(--tnell-gold);
+}
+
+/* Search highlighting */
+.tnell-search-mark {
+  background-color: rgba(180, 154, 101, 0.32);
+  color: inherit;
+  padding: 0 2px;
+  border-radius: 3px;
+}
+
+/* Persistent Mobile Action Dock (WhatsApp + Book Consultation) */
+.tnell-mobile-dock {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .tnell-mobile-dock {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 45;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+    background-color: rgba(23, 23, 23, 0.94);
+    border-top: 1px solid rgba(215, 197, 175, 0.25);
+    backdrop-filter: blur(10px);
+  }
+
+  .tnell-mobile-dock__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 8px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    text-decoration: none;
+    text-align: center;
+  }
+
+  .tnell-mobile-dock__btn--whatsapp {
+    border: 1px solid rgba(247, 244, 238, 0.45);
+    color: #F7F4EE;
+    background: transparent;
+  }
+
+  .tnell-mobile-dock__btn--consult {
+    background-color: var(--tnell-gold);
+    border: 1px solid var(--tnell-gold);
+    color: #171717;
+  }
+
+  body {
+    padding-bottom: 68px;
+  }
+}
+
+/* Footer extensions */
+.tnell-footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr repeat(3, 1fr);
+  gap: 32px;
+  padding: 36px 0;
+  border-top: 1px solid var(--art-line);
+  border-bottom: 1px solid var(--art-line);
+  margin: 28px 0;
+}
+
+@media (max-width: 900px) {
+  .tnell-footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .tnell-footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Always-dark sections in Johnston CSS: guarantee high-contrast ivory/sand tokens regardless of Light/Dark toggle */
+.contact-outro .tnell-footer-col__heading {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #D7C5AF;
+  margin: 0 0 14px;
+}
+
+.contact-outro .tnell-footer-intro {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #C8BFB3;
+  margin: 0 0 12px;
+  max-width: 340px;
+}
+
+.contact-outro .tnell-btn-solid {
+  background-color: var(--tnell-gold);
+  border-color: var(--tnell-gold);
+  color: #171717;
+}
+
+.contact-outro .tnell-btn-solid:hover {
+  background-color: #F7F4EE;
+  border-color: #F7F4EE;
+  color: #171717;
+}
+
+.contact-outro .tnell-btn-outline {
+  color: #F7F4EE;
+  border-color: rgba(247, 244, 238, 0.36);
+}
+
+.tnell-footer-col__heading {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--art-accent);
+  margin: 0 0 14px;
+}
+
+.tnell-footer-col__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 14px;
+}
+
+.tnell-footer-col__list a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.tnell-footer-col__list a:hover {
+  color: var(--tnell-gold);
+}
+
+/* Product Detail Layout */
+.tnell-product-detail {
+  padding: calc(var(--site-header-height) + 32px) 0 clamp(64px, 7vw, 100px);
+}
+
+.tnell-product-detail__grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(28px, 4vw, 60px);
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .tnell-product-detail__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tnell-swatch-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tnell-option-btn {
+  padding: 9px 15px;
+  border-radius: 999px;
+  border: 1px solid var(--art-line);
+  background: transparent;
+  color: var(--text-color);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tnell-option-btn[aria-pressed="true"] {
+  background-color: var(--text-color);
+  color: var(--background-color);
+  border-color: var(--text-color);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tnell-product-card__img,
+  .tnell-btn-primary,
+  .tnell-btn-secondary,
+  .tnell-btn-outline,
+  .tnell-btn-solid {
+    transition: none !important;
+  }
+}

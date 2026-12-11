@@ -1,0 +1,1104 @@
+{
+  "brand": {
+    "name": "TNell Wall Frames",
+    "legalNote": "Publicly presented as TNell Wall Frames (and TNell Wall Frames & Interior in recent recruitment).",
+    "tagline": "DESIGN. FRAME. INSTALL.",
+    "headline": "Every Wall Has a Story.",
+    "subheadline": "Turn your favourite memories and empty walls into beautifully designed, professionally framed displays.",
+    "category": "Premium picture-frame store and wall-gallery design studio",
+    "location": "Sakumono Estate, opposite Gafko Vera Hotel, Accra, Ghana",
+    "city": "Accra",
+    "country": "Ghana",
+    "foundedYear": 2019,
+    "founderNote": "Founded in 2019 in Accra; evolved from an earlier framing operation into TNell Wall Frames' full-service Design, Frame, and Install studio.",
+    "phoneDisplay": "+233 55 209 3382",
+    "phoneHref": "tel:+233552093382",
+    "whatsappNumber": "233552093382",
+    "whatsappUrl": "https://wa.me/233552093382",
+    "social": {
+      "instagram": "https://www.instagram.com/tnellwallframes/",
+      "facebook": "https://www.facebook.com/541003252426225",
+      "linkedin": "https://gh.linkedin.com/company/tnell-wall-frames",
+      "whatsapp": "https://wa.me/233552093382"
+    },
+    "currency": "GHS",
+    "currencySymbol": "GH₵",
+    "pricingPolicy": "Quotation-based custom work. Confirmed GHS price matrix pending client approval.",
+    "logoNotice": "Preview Concept Wordmark — awaiting official TNell vector logo files."
+  },
+  "navigation": {
+    "primary": [
+      {
+        "label": "Home",
+        "href": "index.html"
+      },
+      {
+        "label": "Collections",
+        "href": "collections.html"
+      },
+      {
+        "label": "Wall Galleries",
+        "href": "projects.html"
+      },
+      {
+        "label": "Services",
+        "href": "services.html"
+      },
+      {
+        "label": "About",
+        "href": "about.html"
+      },
+      {
+        "label": "Journal",
+        "href": "blog-list.html"
+      },
+      {
+        "label": "Contact",
+        "href": "contacts.html"
+      }
+    ],
+    "collectionsSubmenu": [
+      {
+        "label": "All Collections",
+        "href": "collections.html"
+      },
+      {
+        "label": "Family Portraits",
+        "href": "collections.html?collection=family-portraits"
+      },
+      {
+        "label": "Wedding Portraits",
+        "href": "collections.html?collection=wedding-portraits"
+      },
+      {
+        "label": "Gallery-Wall Sets",
+        "href": "collections.html?collection=gallery-wall-sets"
+      },
+      {
+        "label": "Abstract Artwork",
+        "href": "collections.html?collection=abstract-artwork"
+      },
+      {
+        "label": "African-Inspired Art",
+        "href": "collections.html?collection=african-inspired"
+      },
+      {
+        "label": "Lux Glossy",
+        "href": "collections.html?collection=lux-glossy"
+      },
+      {
+        "label": "Paper Art",
+        "href": "collections.html?collection=paper-art"
+      }
+    ],
+    "servicesSubmenu": [
+      {
+        "label": "All Framing Services",
+        "href": "services.html"
+      },
+      {
+        "label": "Wall Gallery Design",
+        "href": "wall-galleries.html"
+      },
+      {
+        "label": "Custom Picture Framing",
+        "href": "custom-framing.html"
+      },
+      {
+        "label": "Professional Installation",
+        "href": "installation.html"
+      },
+      {
+        "label": "Corporate & Office Framing",
+        "href": "corporate.html"
+      },
+      {
+        "label": "Book Free Consultation",
+        "href": "consultation.html"
+      }
+    ],
+    "exhibitions": [
+      {
+        "label": "Family Memories",
+        "href": "slider-prism.html"
+      },
+      {
+        "label": "Abstract Artwork",
+        "href": "slider-fluid.html"
+      },
+      {
+        "label": "Monochrome Photography",
+        "href": "slider-grain.html"
+      },
+      {
+        "label": "Wedding & Milestones",
+        "href": "slider-wave.html"
+      },
+      {
+        "label": "Corporate & Office",
+        "href": "slider-current.html"
+      },
+      {
+        "label": "Signature Gallery Walls",
+        "href": "slider-echo.html"
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "wall-gallery-design",
+      "title": "Wall Gallery Design",
+      "shortTitle": "01 / Design",
+      "href": "wall-galleries.html",
+      "summary": "Wall layout planning, proportion mapping, and curated frame compositions tailored to your living room, staircase, bedroom, or office.",
+      "tags": [
+        "wall gallery",
+        "design",
+        "layout",
+        "consultation",
+        "living room",
+        "staircase"
+      ]
+    },
+    {
+      "id": "custom-framing",
+      "title": "Custom Picture Framing",
+      "shortTitle": "02 / Frame",
+      "href": "custom-framing.html",
+      "summary": "Wooden picture frames crafted to custom dimensions with your choice of matte or glossy print finish and classic mount styling.",
+      "tags": [
+        "custom framing",
+        "wooden frames",
+        "matte",
+        "glossy",
+        "sizing",
+        "prints"
+      ]
+    },
+    {
+      "id": "professional-installation",
+      "title": "Professional Installation",
+      "shortTitle": "03 / Install",
+      "href": "installation.html",
+      "summary": "Site measurement visits, precision laser alignment, balanced spacing, and secure mounting so every piece sits level and composed.",
+      "tags": [
+        "installation",
+        "mounting",
+        "measurement",
+        "laser",
+        "alignment",
+        "delivery"
+      ]
+    },
+    {
+      "id": "corporate-solutions",
+      "title": "Corporate & Executive Framing",
+      "shortTitle": "04 / Commercial",
+      "href": "corporate.html",
+      "summary": "Coordinated framing and wall installation for executive offices, show homes, property developers, and hospitality interiors in Accra and across Ghana.",
+      "tags": [
+        "corporate",
+        "office",
+        "showroom",
+        "developers",
+        "commercial",
+        "accra"
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "id": "family-legacy-15",
+      "title": "15-Piece Family Legacy Grid",
+      "collection": "family-portraits",
+      "collectionLabel": "Family Portraits",
+      "category": "Gallery-Wall Sets",
+      "frameFinish": "Black",
+      "availableFinishes": [
+        "Black",
+        "Natural wood",
+        "White"
+      ],
+      "orientation": "Square",
+      "spaces": [
+        "Living room",
+        "Hallway"
+      ],
+      "printFinishes": [
+        "Matte",
+        "Glossy"
+      ],
+      "sizes": [
+        "Custom 15-frame grid",
+        "Compact 9-frame grid",
+        "Custom wall sizing"
+      ],
+      "material": "Crafted solid timber frame with crisp gallery-ivory picture mount",
+      "priceLabel": "Request a Quote",
+      "priceCedi": null,
+      "image": "assets/img/tnell/hero-family-gallery.webp",
+      "gallery": [
+        "assets/img/tnell/hero-family-gallery.webp",
+        "assets/img/tnell/transform-before.webp",
+        "assets/img/tnell/transform-after.webp"
+      ],
+      "alt": "Illustrative design concept: fifteen-piece matte black framed family portrait grid above a cream linen sofa",
+      "imageryStatus": "Illustrative design concept",
+      "description": "A symmetrical multi-frame family composition designed to turn milestone portraits into a cohesive architectural focal point.",
+      "tags": [
+        "family gallery",
+        "family portraits",
+        "15-piece",
+        "black frames",
+        "living room",
+        "multi-frame"
+      ]
+    },
+    {
+      "id": "newlywed-staircase-6",
+      "title": "Six-Piece Wedding Staircase Set",
+      "collection": "wedding-portraits",
+      "collectionLabel": "Wedding Portraits",
+      "category": "Gallery-Wall Sets",
+      "frameFinish": "Natural wood",
+      "availableFinishes": [
+        "Black",
+        "Natural wood",
+        "Gold"
+      ],
+      "orientation": "Portrait",
+      "spaces": [
+        "Staircase",
+        "Hallway",
+        "Bedroom"
+      ],
+      "printFinishes": [
+        "Matte",
+        "Glossy"
+      ],
+      "sizes": [
+        "6-piece ascending set",
+        "4-piece hallway set",
+        "Custom staircase run"
+      ],
+      "material": "Hand-finished timber moulding with balanced ivory matting",
+      "priceLabel": "Request a Quote",
+      "priceCedi": null,
+      "image": "assets/img/tnell/hero-wedding-staircase.webp",
+      "gallery": [
+        "assets/img/tnell/hero-wedding-staircase.webp",
+        "assets/img/tnell/detail-gold-geometric.webp"
+      ],
+      "alt": "Illustrative design concept: six-piece black and natural walnut framed wedding gallery ascending a bright staircase",
+      "imageryStatus": "Illustrative design concept",
+      "description": "Precision-stepped wedding portrait framing engineered for staircase angles, turning wedding photography into a lasting daily presence.",
+      "tags": [
+        "wedding frames",
+        "wedding portraits",
+        "newlyweds",
+        "staircase",
+        "natural wood",
+        "black frames"
+      ]
+    },
+    {
+      "id": "statement-corporate-triptych",
+      "title": "Executive Statement Triptych",
+      "collection": "abstract-artwork",
+      "collectionLabel": "Abstract Artwork",
+      "category": "Large-Format Statements",
+      "frameFinish": "Gold",
+      "availableFinishes": [
+        "Gold",
+        "Black",
+        "Natural wood"
+      ],
+      "orientation": "Portrait",
+      "spaces": [
+        "Corporate space",
+        "Office",
+        "Living room"
+      ],
+      "printFinishes": [
+        "Matte",
+        "Paper Art"
+      ],
+      "sizes": [
+        "3-panel large format",
+        "Oversized single statement",
+        "Custom boardroom span"
+      ],
+      "material": "Slim timber moulding in champagne gold or matte black finish",
+      "priceLabel": "Discuss Your Wall Gallery",
+      "priceCedi": null,
+      "image": "assets/img/tnell/hero-corporate-showroom.webp",
+      "gallery": [
+        "assets/img/tnell/hero-corporate-showroom.webp",
+        "assets/img/tnell/collection-abstract-triptych.webp"
+      ],
+      "alt": "Illustrative design concept: three-piece framed geometric artwork in champagne gold and matte black inside a modern showroom",
+      "imageryStatus": "Illustrative design concept",
+      "description": "Large-format geometric artwork framed for executive suites, property showrooms, and contemporary residential reception walls.",
+      "tags": [
+        "office artwork",
+        "corporate space",
+        "statement piece",
+        "gold frames",
+        "abstract art",
+        "triptych"
+      ]
+    },
+    {
+      "id": "contemporary-abstract-trio",
+      "title": "Warm Neutral Abstract Triptych",
+      "collection": "abstract-artwork",
+      "collectionLabel": "Abstract Artwork",
+      "category": "Abstract Wall Art",
+      "frameFinish": "Black",
+      "availableFinishes": [
+        "Black",
+        "Natural wood",
+        "White"
+      ],
+      "orientation": "Portrait",
+      "spaces": [
+        "Living room",
+        "Bedroom",
+        "Dining room"
+      ],
+      "printFinishes": [
+        "Matte",
+        "Paper Art"
+      ],
+      "sizes": [
+        "A2 Trio (3 panels)",
+        "A1 Trio (3 panels)",
+        "Custom wall width"
+      ],
+      "material": "Slim matte black wooden frame with crisp white mount",
+      "priceLabel": "Enquire About This Design",
+      "priceCedi": null,
+      "image": "assets/img/tnell/collection-abstract-triptych.webp",
+      "gallery": [
+        "assets/img/tnell/collection-abstract-triptych.webp",
+        "assets/img/tnell/transform-after.webp"
+      ],
+      "alt": "Illustrative design concept: three matte black framed warm earth-tone abstract prints above a cream sofa",
+      "imageryStatus": "Illustrative design concept",
+      "description": "Balanced earth-tone and charcoal abstract compositions paired with slim black wooden framing for calm contemporary interiors.",
+      "tags": [
+        "abstract art",
+        "black frames",
+        "living room",
+        "triptych",
+        "neutral decor"
+      ]
+    },
+    {
+      "id": "african-heritage-duo",
+      "title": "Ghanaian Contemporary Art Pair",
+      "collection": "african-inspired",
+      "collectionLabel": "African-Inspired Artwork",
+      "category": "African-Inspired Art",
+      "frameFinish": "Natural wood",
+      "availableFinishes": [
+        "Natural wood",
+        "Black",
+        "Gold"
+      ],
+      "orientation": "Portrait",
+      "spaces": [
+        "Dining room",
+        "Living room",
+        "Office"
+      ],
+      "printFinishes": [
+        "Paper Art",
+        "Matte"
+      ],
+      "sizes": [
+        "Matched pair (24 × 32 in)",
+        "Large statement pair",
+        "Custom sizing"
+      ],
+      "material": "Hand-finished natural walnut wooden frame with bevelled ivory mount",
+      "priceLabel": "Request a Quote",
+      "priceCedi": null,
+      "image": "assets/img/tnell/detail-gold-geometric.webp",
+      "gallery": [
+        "assets/img/tnell/detail-gold-geometric.webp",
+        "assets/img/tnell/detail-paper-botanical.webp"
+      ],
+      "alt": "Illustrative design concept: pair of contemporary African-inspired artworks in natural walnut frames over a timber sideboard",
+      "imageryStatus": "Illustrative design concept",
+      "description": "Warm walnut hardwood frames highlighting textured West African inspired motifs and rich organic colour harmonies.",
+      "tags": [
+        "african art",
+        "natural wood",
+        "walnut",
+        "dining room",
+        "paper art",
+        "botanical"
+      ]
+    },
+    {
+      "id": "recreation-motivational-grid",
+      "title": "Studio Monochrome & Typography Set",
+      "collection": "motivational-artwork",
+      "collectionLabel": "Motivational & Typography",
+      "category": "Motivational Wall Art",
+      "frameFinish": "Black",
+      "availableFinishes": [
+        "Black",
+        "White"
+      ],
+      "orientation": "Portrait",
+      "spaces": [
+        "Office",
+        "Living room",
+        "Bedroom"
+      ],
+      "printFinishes": [
+        "Matte",
+        "Glossy"
+      ],
+      "sizes": [
+        "4-piece grid",
+        "6-piece studio wall",
+        "Custom sizing"
+      ],
+      "material": "Precision-mitred matte black timber frame",
+      "priceLabel": "Customize Your Frame",
+      "priceCedi": null,
+      "image": "assets/img/tnell/detail-abstract-mount.webp",
+      "gallery": [
+        "assets/img/tnell/detail-abstract-mount.webp",
+        "assets/img/tnell/transform-before.webp"
+      ],
+      "alt": "Illustrative design concept: four matte black framed monochrome graphic prints in a modern lounge and study",
+      "imageryStatus": "Illustrative design concept",
+      "description": "Crisp monochrome typography and graphic compositions crafted for creative workspaces, study corners, and recreation rooms.",
+      "tags": [
+        "motivational",
+        "typography",
+        "office artwork",
+        "black frames",
+        "monochrome",
+        "black and white"
+      ]
+    },
+    {
+      "id": "lux-glossy-signature",
+      "title": "Lux Glossy Signature Series",
+      "collection": "lux-glossy",
+      "collectionLabel": "Lux Glossy",
+      "category": "Lux Glossy",
+      "frameFinish": "Gold",
+      "availableFinishes": [
+        "Black",
+        "Gold",
+        "Natural wood"
+      ],
+      "orientation": "Landscape",
+      "spaces": [
+        "Living room",
+        "Office",
+        "Corporate space"
+      ],
+      "printFinishes": [
+        "Glossy"
+      ],
+      "sizes": [
+        "Medium statement",
+        "Large format",
+        "Custom dimensions"
+      ],
+      "material": "Wooden frame structure with high-clarity glossy print finish",
+      "priceLabel": "Request a Quote",
+      "priceCedi": null,
+      "image": "assets/img/tnell/detail-family-frames.webp",
+      "gallery": [
+        "assets/img/tnell/detail-family-frames.webp",
+        "assets/img/tnell/detail-gold-geometric.webp"
+      ],
+      "alt": "Illustrative design concept: close-up of Lux Glossy framed print alongside black, walnut, and champagne gold wooden frame corners",
+      "imageryStatus": "Illustrative design concept",
+      "description": "Vibrant, high-definition glossy print presentation paired with TNell's signature wooden frame profiles. Exact specification confirmed during consultation.",
+      "tags": [
+        "lux glossy",
+        "glossy",
+        "custom framing",
+        "wooden frames",
+        "gold",
+        "black frames"
+      ]
+    },
+    {
+      "id": "paper-art-botanical",
+      "title": "Paper Art & Botanical Mount Series",
+      "collection": "paper-art",
+      "collectionLabel": "Paper Art",
+      "category": "Paper Art & Botanical",
+      "frameFinish": "White",
+      "availableFinishes": [
+        "White",
+        "Natural wood",
+        "Black"
+      ],
+      "orientation": "Portrait",
+      "spaces": [
+        "Bedroom",
+        "Dining room",
+        "Hallway",
+        "Living room"
+      ],
+      "printFinishes": [
+        "Matte",
+        "Paper Art"
+      ],
+      "sizes": [
+        "Single botanical print",
+        "Diptyque pair",
+        "6-piece gallery wall"
+      ],
+      "material": "Wooden frame with deep bevelled ivory mount and textured matte paper finish",
+      "priceLabel": "Enquire About This Design",
+      "priceCedi": null,
+      "image": "assets/img/tnell/detail-paper-botanical.webp",
+      "gallery": [
+        "assets/img/tnell/detail-paper-botanical.webp",
+        "assets/img/tnell/transform-after.webp"
+      ],
+      "alt": "Illustrative design concept: framed textured paper art prints with deep white bevelled mounts",
+      "imageryStatus": "Illustrative design concept",
+      "description": "Tactile matte paper prints recessed inside generous gallery-ivory mounts for quiet elegance across bedrooms, dining spaces, and hallways.",
+      "tags": [
+        "paper art",
+        "botanical",
+        "white frames",
+        "matte",
+        "bedroom",
+        "dining room"
+      ]
+    },
+    {
+      "id": "living-room-botanical-6",
+      "title": "Six-Frame Living Room Gallery Set",
+      "collection": "gallery-wall-sets",
+      "collectionLabel": "Gallery-Wall Sets",
+      "category": "Botanical & Geometric",
+      "frameFinish": "Black",
+      "availableFinishes": [
+        "Black",
+        "Natural wood",
+        "White",
+        "Gold"
+      ],
+      "orientation": "Portrait",
+      "spaces": [
+        "Living room",
+        "Dining room"
+      ],
+      "printFinishes": [
+        "Matte",
+        "Paper Art"
+      ],
+      "sizes": [
+        "6-frame balanced grid",
+        "Custom sofa-width layout"
+      ],
+      "material": "Alternating matte black and natural walnut wooden frames",
+      "priceLabel": "Discuss Your Wall Gallery",
+      "priceCedi": null,
+      "image": "assets/img/tnell/transform-after.webp",
+      "gallery": [
+        "assets/img/tnell/transform-after.webp",
+        "assets/img/tnell/transform-before.webp"
+      ],
+      "alt": "Illustrative design concept: six-piece alternating black and walnut gallery wall centered above an oatmeal sofa",
+      "imageryStatus": "Illustrative design concept",
+      "description": "Our signature residential transformation layout combining clean two-row symmetry with warm neutral tones and mixed wood-and-black finishes.",
+      "tags": [
+        "gallery wall",
+        "living room",
+        "six-piece",
+        "botanical",
+        "before and after",
+        "black frames",
+        "natural wood"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "family-legacy-gallery",
+      "number": "01",
+      "title": "15-Piece Family Legacy Gallery",
+      "category": "Family Gallery",
+      "categorySlug": "family",
+      "subtitle": "Multi-frame family portrait wall",
+      "location": "Residential Concept — Accra",
+      "imageryStatus": "Illustrative design concept (inspired by TNell's documented 15-piece family gallery work)",
+      "image": "assets/img/tnell/hero-family-gallery.webp",
+      "alt": "Illustrative design concept: fifteen-piece black framed family portrait gallery wall in a bright Accra living room",
+      "challenge": "Transforming a wide blank living-room wall into a warm, balanced home for fifteen milestone family portraits without visual clutter.",
+      "approach": "Grid proportion mapping above the main sofa with uniform frame width, generous white mounts, and laser-leveled spacing.",
+      "installation": "Measured centerlines, balanced vertical and horizontal reveals, and secure wall mounting.",
+      "specs": {
+        "configuration": "15-piece symmetrical grid",
+        "frameProfile": "Slim matte black wooden frame",
+        "matting": "Gallery-ivory mount",
+        "service": "Design · Frame · Install"
+      }
+    },
+    {
+      "id": "newlywed-staircase-gallery",
+      "number": "02",
+      "title": "Newlywed Six-Frame Staircase",
+      "category": "Wedding",
+      "categorySlug": "wedding",
+      "subtitle": "Stepped wedding memory installation",
+      "location": "Residential Concept — Accra",
+      "imageryStatus": "Illustrative design concept (inspired by TNell's documented six-set newlywed gallery work)",
+      "image": "assets/img/tnell/hero-wedding-staircase.webp",
+      "alt": "Illustrative design concept: six-frame wedding gallery wall aligned cleanly up a sunlit wooden staircase",
+      "challenge": "Honoring wedding memories along a sloped staircase wall where eye-line height changes with every step.",
+      "approach": "Calculated stair-pitch rhythm pairing black and natural walnut timber frames with crisp monochrome & warm prints.",
+      "installation": "Laser-pitched alignment along the stringer line with secure anchors.",
+      "specs": {
+        "configuration": "6-piece stepped staircase run",
+        "frameProfile": "Matte black & natural walnut wood",
+        "matting": "Wide ivory archival-style mount",
+        "service": "Design · Frame · Install"
+      }
+    },
+    {
+      "id": "corporate-showroom-triptych",
+      "number": "03",
+      "title": "Executive Showroom Triptych",
+      "category": "Corporate",
+      "categorySlug": "corporate",
+      "subtitle": "Commercial & showroom framing",
+      "location": "Commercial Concept — Greater Accra",
+      "imageryStatus": "Illustrative design concept (inspired by TNell's public corporate & showroom framing direction)",
+      "image": "assets/img/tnell/hero-corporate-showroom.webp",
+      "alt": "Illustrative design concept: oversized three-panel geometric triptych in an executive showroom",
+      "challenge": "Anchoring a high-ceiling property showroom and executive reception room with architectural presence.",
+      "approach": "Oversized 3-panel geometric composition framed in champagne gold and matte black to complement natural stone and walnut finishes.",
+      "installation": "Site measurement consultation, coordinated multi-panel hanging, and level verification.",
+      "specs": {
+        "configuration": "3-panel large-format triptych",
+        "frameProfile": "Champagne gold & matte black wood",
+        "matting": "Museum-proportion border",
+        "service": "Site Measurement · Frame · Install"
+      }
+    },
+    {
+      "id": "recreation-motivational-wall",
+      "number": "04",
+      "title": "Study & Lounge Monochrome Wall",
+      "category": "Motivational",
+      "categorySlug": "motivational",
+      "subtitle": "Sleek black-frame studio & lounge set",
+      "location": "Residential / Studio Concept",
+      "imageryStatus": "Illustrative design concept (inspired by TNell's documented motivational room framing)",
+      "image": "assets/img/tnell/detail-abstract-mount.webp",
+      "alt": "Illustrative design concept: four sleek black framed monochrome artworks in a modern study lounge",
+      "challenge": "Creating an energizing yet refined focal wall for a personal study and recreation lounge.",
+      "approach": "Coordinated monochrome graphic compositions in crisp matte black wooden frames for clean visual contrast.",
+      "installation": "Tightly spaced architectural grid leveled with laser alignment.",
+      "specs": {
+        "configuration": "4-piece coordinated wall set",
+        "frameProfile": "Matte black wooden frame",
+        "matting": "Crisp white interior border",
+        "service": "Design · Frame · Install"
+      }
+    },
+    {
+      "id": "large-format-statement-living",
+      "number": "05",
+      "title": "Large-Format Abstract Trio",
+      "category": "Statement Piece",
+      "categorySlug": "statement",
+      "subtitle": "Living-room spatial centerpiece",
+      "location": "Residential Concept — Accra",
+      "imageryStatus": "Illustrative design concept",
+      "image": "assets/img/tnell/collection-abstract-triptych.webp",
+      "alt": "Illustrative design concept: three oversized abstract frames above a contemporary bouclé sofa",
+      "challenge": "Filling a generous open-plan lounge wall so the seating area feels intentional and grounded.",
+      "approach": "Scaled triptych spanning two-thirds of the sofa width with warm earth tones echoing natural timber furniture.",
+      "installation": "Measured placement at optimal seated eye level with dual-point wall anchors.",
+      "specs": {
+        "configuration": "3-panel oversized statement wall",
+        "frameProfile": "Slim matte black wood",
+        "matting": "Wide gallery-white mount",
+        "service": "Design · Frame · Install"
+      }
+    }
+  ],
+  "journal": [
+    {
+      "id": "a-slower-way-of-seeing",
+      "title": "How to Plan a Balanced Family Gallery Wall",
+      "category": "gallery-design",
+      "categoryLabel": "Gallery Design",
+      "readTime": "3 min read",
+      "date": "2026-11-14",
+      "dateLabel": "14 November 2026",
+      "image": "assets/img/tnell/detail-family-frames.webp",
+      "alt": "Frame moulding profiles, matboard corners, and layout sketches on a workbench",
+      "excerpt": "Why wall proportions, sofa width, and consistent spacing matter more than frame count when turning family memories into a calm focal wall.",
+      "tags": [
+        "gallery-wall",
+        "family-photos",
+        "layout"
+      ]
+    },
+    {
+      "id": "color-relationships-in-practice",
+      "title": "Choosing Frame Finishes for Ghanaian Interiors",
+      "category": "materials",
+      "categoryLabel": "Materials & Finishes",
+      "readTime": "3 min read",
+      "date": "2026-11-02",
+      "dateLabel": "2 November 2026",
+      "image": "assets/img/tnell/detail-family-frames.webp",
+      "alt": "Comparison of matte black, natural walnut, and champagne gold wood frame corners",
+      "excerpt": "How matte black, natural walnut, white, and champagne gold wooden frames interact with warm plaster walls, daylight, and wood furniture.",
+      "tags": [
+        "wooden-frames",
+        "finishes",
+        "interiors"
+      ]
+    },
+    {
+      "id": "beginning-a-new-study",
+      "title": "Why Professional Measurement and Alignment Change Everything",
+      "category": "installation",
+      "categoryLabel": "Installation Craft",
+      "readTime": "2 min read",
+      "date": "2026-10-22",
+      "dateLabel": "22 October 2026",
+      "image": "assets/img/tnell/transform-after.webp",
+      "alt": "Precision laser alignment and mounting of a framed piece on a warm plaster wall",
+      "excerpt": "Great framing only looks finished when every piece hangs level, centered to the room's architecture, and secured properly.",
+      "tags": [
+        "installation",
+        "alignment",
+        "measurement"
+      ]
+    },
+    {
+      "id": "a-place-for-unfinished-thoughts",
+      "title": "Matte vs. Glossy Prints: Selecting the Right Finish",
+      "category": "materials",
+      "categoryLabel": "Materials & Finishes",
+      "readTime": "3 min read",
+      "date": "2026-10-10",
+      "dateLabel": "10 October 2026",
+      "image": "assets/img/tnell/detail-paper-botanical.webp",
+      "alt": "Textured matte fine-art paper print set inside a bevelled ivory mount",
+      "excerpt": "Understanding how daylight, room glare, and artwork subject guide whether matte paper art or glossy finishes suit your space best.",
+      "tags": [
+        "matte",
+        "glossy",
+        "paper-art"
+      ]
+    },
+    {
+      "id": "let-the-brush-lead",
+      "title": "Framing Executive Offices and Show Homes in Accra",
+      "category": "corporate",
+      "categoryLabel": "Corporate Spaces",
+      "readTime": "3 min read",
+      "date": "2026-09-28",
+      "dateLabel": "28 September 2026",
+      "image": "assets/img/tnell/hero-corporate-showroom.webp",
+      "alt": "Framed geometric triptych inside a contemporary executive showroom",
+      "excerpt": "How property developers, offices, and hospitality venues use coordinated large-format framing to signal polish from the reception desk inward.",
+      "tags": [
+        "corporate",
+        "office",
+        "accra"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-what-tnell-does",
+      "category": "Services",
+      "question": "What does TNell Wall Frames actually do?",
+      "answer": "TNell Wall Frames is a full-service picture framing and wall-gallery design studio in Sakumono Estate, Accra. We handle the complete Design, Frame, and Install journey—helping you select or size artwork and personal photographs, craft custom wooden frames, and professionally measure and mount the finished display on your wall."
+    },
+    {
+      "id": "faq-consultation",
+      "category": "Consultation",
+      "question": "How does the free wall-gallery consultation work?",
+      "answer": "You can share a photo of your blank wall or the images you want to frame via our consultation form or WhatsApp (+233 55 209 3382). We discuss your space, preferred style, and frame count, and arrange site measurements when required before preparing a tailored quotation. Eligibility and site-visit coverage outside Greater Accra are confirmed during booking."
+    },
+    {
+      "id": "faq-materials",
+      "category": "Materials",
+      "question": "What are your frames made of?",
+      "answer": "TNell frames are crafted from wood in clean, contemporary profiles—including matte black, natural walnut, white, and champagne gold finishes—and are not glass-structured frames. Print finish options include matte and glossy depending on your preference and frame size. Exact protective glazing specifications for individual orders are confirmed during quotation."
+    },
+    {
+      "id": "faq-pricing",
+      "category": "Pricing",
+      "question": "Why are custom quotations used instead of fixed prices on every piece?",
+      "answer": "Because wall dimensions, frame counts, moulding finishes, print sizes, and installation requirements vary from room to room, TNell prepares clear quotations in Ghana Cedis (GHS / GH₵) tailored to your project before production begins."
+    },
+    {
+      "id": "faq-turnaround",
+      "category": "Delivery & Installation",
+      "question": "How long do production, delivery, and installation take?",
+      "answer": "Standard custom framing turnaround and complex multi-frame gallery installation schedules are confirmed in writing after print previews and measurements are approved. Please confirm your target date with our team via WhatsApp so we can lock in a realistic production and installation window."
+    },
+    {
+      "id": "faq-photos",
+      "category": "Artwork & Photos",
+      "question": "Can I send my own wedding or family photographs to be printed and framed?",
+      "answer": "Yes. After initiating your consultation or WhatsApp enquiry, you can share high-resolution photographs directly on WhatsApp or via our approved file-transfer instructions so we can review print clarity, aspect ratios, and recommended sizing before printing."
+    },
+    {
+      "id": "faq-corporate",
+      "category": "Corporate",
+      "question": "Do you work with corporate offices, interior designers, and property developers?",
+      "answer": "Yes. Alongside residential homes, TNell works on executive offices, recreation rooms, show homes, and commercial interiors—coordinating multi-piece installations, site measurements, and leveled mounting."
+    },
+    {
+      "id": "faq-location",
+      "category": "Visit Us",
+      "question": "Where is TNell Wall Frames located?",
+      "answer": "We are located at Sakumono Estate, opposite Gafko Vera Hotel, Accra, Ghana. Contact us on +233 55 209 3382 or WhatsApp before visiting so our team can prepare frame and finish samples for your appointment."
+    }
+  ],
+  "pages": [
+    {
+      "title": "Home — TNell Wall Frames",
+      "url": "index.html",
+      "type": "Page",
+      "description": "Every wall has a story. Design, Frame, and Install custom picture frames and wall galleries in Accra, Ghana.",
+      "tags": [
+        "home",
+        "tnell",
+        "design",
+        "frame",
+        "install",
+        "accra"
+      ]
+    },
+    {
+      "title": "Collections & Frame Catalogue",
+      "url": "collections.html",
+      "type": "Catalogue",
+      "description": "Browse TNell framing collections by style, finish, orientation, and room space.",
+      "tags": [
+        "collections",
+        "shop",
+        "catalogue",
+        "black frames",
+        "paper art",
+        "lux glossy",
+        "family gallery",
+        "wedding frames"
+      ]
+    },
+    {
+      "title": "Wall Gallery Projects",
+      "url": "projects.html",
+      "type": "Portfolio",
+      "description": "Explore family, wedding, statement, motivational, and corporate wall-gallery transformations.",
+      "tags": [
+        "projects",
+        "galleries",
+        "case studies",
+        "residential",
+        "corporate"
+      ]
+    },
+    {
+      "title": "Framing & Installation Services",
+      "url": "services.html",
+      "type": "Service",
+      "description": "Design, Frame, and Install end-to-end framing, wall layout design, and laser-aligned mounting.",
+      "tags": [
+        "services",
+        "design",
+        "frame",
+        "install",
+        "consultation"
+      ]
+    },
+    {
+      "title": "Wall Gallery Design Service",
+      "url": "wall-galleries.html",
+      "type": "Service",
+      "description": "Bespoke multi-frame wall gallery design for living rooms, staircases, and offices.",
+      "tags": [
+        "wall gallery",
+        "gallery design",
+        "staircase",
+        "living room"
+      ]
+    },
+    {
+      "title": "Custom Picture Framing",
+      "url": "custom-framing.html",
+      "type": "Service",
+      "description": "Custom-sized wooden frames with matte or glossy print options and balanced mounts.",
+      "tags": [
+        "custom framing",
+        "wooden frames",
+        "matte",
+        "glossy",
+        "sizing"
+      ]
+    },
+    {
+      "title": "Professional Wall Installation",
+      "url": "installation.html",
+      "type": "Service",
+      "description": "Site measurement, laser leveling, and clean wall mounting in Accra.",
+      "tags": [
+        "installation",
+        "mounting",
+        "measurement",
+        "laser"
+      ]
+    },
+    {
+      "title": "Corporate & Commercial Solutions",
+      "url": "corporate.html",
+      "type": "Service",
+      "description": "Coordinated office, showroom, hospitality, and developer wall framing across Ghana.",
+      "tags": [
+        "corporate",
+        "office artwork",
+        "showroom",
+        "developers",
+        "commercial"
+      ]
+    },
+    {
+      "title": "Book a Free Consultation",
+      "url": "consultation.html",
+      "type": "Consultation",
+      "description": "Schedule a wall-gallery consultation and send your project details directly on WhatsApp.",
+      "tags": [
+        "consultation",
+        "book",
+        "quote",
+        "whatsapp",
+        "sakumono"
+      ]
+    },
+    {
+      "title": "Pricing & Quotation Guide",
+      "url": "pricing.html",
+      "type": "Guide",
+      "description": "Transparent quotation workflow in Ghana Cedis (GHS / GH₵) for single frames, gallery sets, and commercial spaces.",
+      "tags": [
+        "pricing",
+        "quote",
+        "ghs",
+        "cedis",
+        "cost"
+      ]
+    },
+    {
+      "title": "Enquiry List",
+      "url": "enquiry-list.html",
+      "type": "Enquiry",
+      "description": "Review your selected frame designs, finishes, and sizes and send a single WhatsApp quotation request.",
+      "tags": [
+        "enquiry",
+        "quote list",
+        "whatsapp"
+      ]
+    },
+    {
+      "title": "About TNell Wall Frames",
+      "url": "about.html",
+      "type": "About",
+      "description": "Our story in Accra since 2019: helping working professionals, families, and businesses finish their walls without stress.",
+      "tags": [
+        "about",
+        "story",
+        "accra",
+        "sakumono",
+        "2019"
+      ]
+    },
+    {
+      "title": "Journal & Wall Inspiration",
+      "url": "blog-list.html",
+      "type": "Journal",
+      "description": "Practical guides on gallery-wall spacing, frame finishes, print types, and office styling.",
+      "tags": [
+        "journal",
+        "blog",
+        "inspiration",
+        "guide"
+      ]
+    },
+    {
+      "title": "Frequently Asked Questions",
+      "url": "faq.html",
+      "type": "FAQ",
+      "description": "Answers on wood frame materials, print finishes, measurements, delivery, and installation.",
+      "tags": [
+        "faq",
+        "questions",
+        "delivery",
+        "installation",
+        "materials"
+      ]
+    },
+    {
+      "title": "Delivery & Installation Information",
+      "url": "delivery-installation.html",
+      "type": "Guide",
+      "description": "How site measurements, safe transport, delivery scheduling, and professional mounting work.",
+      "tags": [
+        "delivery",
+        "installation",
+        "schedule",
+        "accra"
+      ]
+    },
+    {
+      "title": "Contact TNell Wall Frames",
+      "url": "contacts.html",
+      "type": "Contact",
+      "description": "Sakumono Estate, opposite Gafko Vera Hotel, Accra. Phone and WhatsApp +233 55 209 3382.",
+      "tags": [
+        "contact",
+        "location",
+        "sakumono",
+        "whatsapp",
+        "phone"
+      ]
+    },
+    {
+      "title": "Privacy Policy",
+      "url": "privacy.html",
+      "type": "Legal",
+      "description": "Draft privacy notice governing customer enquiries and submitted photographs pending client review.",
+      "tags": [
+        "privacy",
+        "policy"
+      ]
+    },
+    {
+      "title": "Terms & Conditions",
+      "url": "terms.html",
+      "type": "Legal",
+      "description": "Draft service and quotation terms pending TNell Wall Frames commercial approval.",
+      "tags": [
+        "terms",
+        "conditions"
+      ]
+    }
+  ]
+}

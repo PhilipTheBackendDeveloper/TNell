@@ -1,0 +1,11 @@
+{
+  "name": "tnell-wall-frames-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TNell Wall Frames — Premium picture framing, wall-gallery design and installation studio in Accra, Ghana.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "test": "node scripts/test-e2e.mjs"
+  }
+}
