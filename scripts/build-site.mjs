@@ -48,8 +48,9 @@ ${indexable
 `;
 fs.writeFileSync(path.resolve('sitemap.xml'), sitemapXml, 'utf8');
 
-// Generate vercel.json for clean static deployment, custom 404, MIME types, and security headers
+// Generate vercel.json for clean static deployment from public/, custom 404, MIME types, and security headers
 const vercelConfig = {
+  outputDirectory: 'public',
   cleanUrls: false,
   trailingSlash: false,
   headers: [
@@ -148,4 +149,31 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`Built and validated ${allFilenames.size} HTML pages, sitemap.xml (${indexable.length} URLs), robots.txt, and vercel.json cleanly.`);
+// Assemble clean production output directory in public/ (excluding dev scripts, PDFs, docs, and raw masters)
+const publicDir = path.resolve('public');
+fs.rmSync(publicDir, { recursive: true, force: true });
+fs.mkdirSync(publicDir, { recursive: true });
+
+for (const [filename, html] of Object.entries(pages)) {
+  fs.writeFileSync(path.join(publicDir, filename), html, 'utf8');
+}
+fs.writeFileSync(path.join(publicDir, 'robots.txt'), robotsTxt, 'utf8');
+fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), sitemapXml, 'utf8');
+
+function copyDirFiltered(src, dest) {
+  fs.mkdirSync(dest, { recursive: true });
+  for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
+    const srcPath = path.join(src, entry.name);
+    const destPath = path.join(dest, entry.name);
+    if (entry.isDirectory()) {
+      if (entry.name === 'masters') continue;
+      copyDirFiltered(srcPath, destPath);
+    } else if (entry.isFile()) {
+      fs.copyFileSync(srcPath, destPath);
+    }
+  }
+}
+
+copyDirFiltered(path.resolve('assets'), path.join(publicDir, 'assets'));
+
+console.log(`Built and validated ${allFilenames.size} HTML pages into root and public/, sitemap.xml (${indexable.length} URLs), robots.txt, and vercel.json cleanly.`);
