@@ -7,9 +7,12 @@ function buildIndexPage(data) {
       isH1: true,
       title: 'Every Wall Has a Story.',
       summary: 'Turn your favourite memories and empty walls into beautifully designed, professionally framed displays.',
-      img: 'assets/img/tnell/hero-family-gallery.webp',
-      imgSm: 'assets/img/tnell/hero-family-gallery-768.webp',
-      alt: 'Illustrative design concept: fifteen-piece black framed Ghanaian family gallery wall above a linen sofa',
+      img: 'assets/img/tnell/supplied-living-room.webp',
+      imgSm: 'assets/img/tnell/supplied-living-room-768.webp',
+      videoSrc: 'assets/video/hero-background.mp4',
+      width: 1600,
+      height: 900,
+      alt: 'Illustrative design concept: warm living room with a framed family gallery above a cream sofa',
       primaryCta: { label: 'Book a Free Consultation', href: 'consultation.html' },
       secondaryCta: { label: 'Explore Our Collections', href: 'collections.html' },
       linkHref: 'project-details.html?work=family-legacy-gallery',
@@ -20,9 +23,9 @@ function buildIndexPage(data) {
       isH1: false,
       title: 'Designed for the Spaces You Love.',
       summary: 'Custom wooden framing, thoughtful layout planning, and precision staircase or living-room installation across Accra.',
-      img: 'assets/img/tnell/hero-wedding-staircase.webp',
-      imgSm: 'assets/img/tnell/hero-wedding-staircase-768.webp',
-      alt: 'Illustrative design concept: six-piece black and walnut framed wedding gallery ascending a modern oak staircase',
+      img: 'assets/img/tnell/supplied-wedding-staircase.webp',
+      imgSm: 'assets/img/tnell/supplied-wedding-staircase-768.webp',
+      alt: 'Illustrative design concept: framed wedding portrait beside a bright staircase gallery',
       primaryCta: { label: 'Book a Free Consultation', href: 'consultation.html' },
       secondaryCta: { label: 'Explore Our Collections', href: 'collections.html?collection=wedding-portraits' },
       linkHref: 'project-details.html?work=newlywed-staircase-gallery',
@@ -33,9 +36,9 @@ function buildIndexPage(data) {
       isH1: false,
       title: 'Crafted Wood. Levelled to the Millimetre.',
       summary: 'Large-format triptychs and coordinated corporate wall displays tailored for executive offices and show homes.',
-      img: 'assets/img/tnell/hero-corporate-showroom.webp',
-      imgSm: 'assets/img/tnell/hero-corporate-showroom-768.webp',
-      alt: 'Illustrative design concept: three-piece geometric triptych in champagne gold and matte black inside a modern Accra showroom',
+      img: 'assets/img/tnell/supplied-office-gallery.webp',
+      imgSm: 'assets/img/tnell/supplied-office-gallery-768.webp',
+      alt: 'Illustrative design concept: warm executive office with a coordinated framed gallery wall',
       primaryCta: { label: 'Book a Free Consultation', href: 'consultation.html' },
       secondaryCta: { label: 'Explore Corporate Solutions', href: 'corporate.html' },
       linkHref: 'project-details.html?work=corporate-showroom-triptych',
@@ -54,8 +57,9 @@ function buildIndexPage(data) {
                                 <div class="feature-slider__media" data-gsap-enter="film" data-feature-media>
                                     <picture>
                                         <source media="(max-width: 767px)" srcset="${esc(s.imgSm)}">
-                                        <img class="feature-slider__image" src="${esc(s.img)}" width="1152" height="864" alt="${esc(s.alt)}" ${fetchAttr}>
-                                    </picture>
+                                        <img class="feature-slider__image" src="${esc(s.img)}" width="${s.width || 1448}" height="${s.height || 1086}" alt="${esc(s.alt)}" ${fetchAttr}>
+                                    </picture>${s.videoSrc ? `
+                                    <video class="feature-slider__video" data-feature-video data-video-src="${esc(s.videoSrc)}" muted playsinline preload="none" poster="${esc(s.img)}" aria-hidden="true"></video>` : ''}
                                 </div>
                                 <div class="feature-slider__content container" data-gsap-enter="title">
                                     <p class="feature-slider__eyebrow">${esc(s.eyebrow)}</p>
@@ -107,11 +111,11 @@ function buildIndexPage(data) {
     .join('\n');
 
   const featuredCats = [
-    { label: 'Family Portraits', href: 'collections.html?collection=family-portraits', img: 'assets/img/tnell/hero-family-gallery-768.webp' },
-    { label: 'Wedding Portraits', href: 'collections.html?collection=wedding-portraits', img: 'assets/img/tnell/hero-wedding-staircase-768.webp' },
-    { label: 'Abstract Art', href: 'collections.html?collection=abstract-artwork', img: 'assets/img/tnell/collection-abstract-triptych-768.webp' },
-    { label: 'Lux Glossy', href: 'collections.html?collection=lux-glossy', img: 'assets/img/tnell/detail-family-frames-768.webp' },
-    { label: 'Paper Art', href: 'collections.html?collection=paper-art', img: 'assets/img/tnell/detail-paper-botanical-768.webp' }
+    { label: 'Family Portraits', href: 'collections.html?collection=family-portraits', img: 'assets/img/tnell/supplied-family-gallery-768.webp' },
+    { label: 'Wedding Portraits', href: 'collections.html?collection=wedding-portraits', img: 'assets/img/tnell/supplied-wedding-staircase-768.webp' },
+    { label: 'Abstract Art', href: 'collections.html?collection=abstract-artwork', img: 'assets/img/tnell/supplied-abstract-art-768.webp' },
+    { label: 'Lux Glossy', href: 'collections.html?collection=lux-glossy', img: 'assets/img/tnell/supplied-family-portrait-768.webp' },
+    { label: 'Paper Art', href: 'collections.html?collection=paper-art', img: 'assets/img/tnell/supplied-dining-room.webp' }
   ];
 
   const categoryCards = featuredCats
@@ -165,6 +169,7 @@ function buildIndexPage(data) {
                             <span class="slider-arrow__glyph slider-arrow__glyph--next" aria-hidden="true"></span>
                         </button>
                     </div>
+                    <button class="button button--slider feature-slider__video-toggle" type="button" data-feature-video-toggle aria-pressed="false" hidden>Play film</button>
                     <div class="feature-slider__controls container" data-gsap-enter="rise" data-feature-controls hidden>
                         <div class="feature-slider__index" aria-label="Choose a wall concept">
                             <button class="feature-slider__select" type="button" data-feature-select="0" aria-label="Show Every Wall Has a Story" aria-pressed="true">01<span class="feature-slider__index-line" aria-hidden="true"></span></button>
@@ -739,10 +744,10 @@ function buildAboutPage(data) {
                         <div class="studio-about__composition">
                             <figure class="studio-about__figure">
                                 <div class="studio-about__mount" data-gsap-scroll="mask" data-image-effect="journal">
-                                    <img class="studio-about__image" src="assets/img/tnell/about-staircase-portrait.webp" width="1000" height="1200" alt="Illustrative concept: framed black and walnut wedding portraits rising along a modern wooden staircase" decoding="async">
+                                    <img class="studio-about__image" src="assets/img/tnell/supplied-consultant.webp" width="1448" height="1086" alt="Illustrative design concept: TNell consultant presenting a framed family portrait" decoding="async">
                                 </div>
                                 <figcaption class="studio-about__caption">
-                                    <span>Illustrative interior concept · Gallery Staircase</span>
+                                    <span>Illustrative consultation concept · Family Portrait Framing</span>
                                 </figcaption>
                             </figure>
                             <div class="studio-about__copy" data-gsap-scroll="title">

@@ -883,3 +883,63 @@ html[data-theme="dark"] .tnell-field-error {
     transition: none !important;
   }
 }
+
+@media (max-width: 767px) {
+  .feature-slider__image {
+    filter: brightness(0.72) saturate(0.82);
+  }
+
+
+
+  .feature-slider__content {
+    bottom: calc(104px + env(safe-area-inset-bottom, 0px)) !important;
+    padding-bottom: 0 !important;
+  }
+
+  .feature-slider__eyebrow {
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    margin-bottom: 12px;
+  }
+
+  .feature-slider__title {
+    font-size: clamp(42px, 11vw, 58px);
+    letter-spacing: -0.055em;
+    line-height: 0.96;
+    max-width: 13ch;
+  }
+
+  .feature-slider__detail {
+    gap: 12px;
+    margin-top: 16px;
+  }
+
+  .feature-slider__summary {
+    font-size: 14px;
+    line-height: 1.45;
+    max-width: 36ch;
+  }
+
+  .tnell-hero-actions {
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .tnell-btn-primary,
+  .tnell-btn-secondary {
+    font-size: 10px;
+    padding: 10px 14px;
+  }
+
+  .feature-slider__link {
+    min-height: 36px;
+  }
+
+  .feature-slider__controls {
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+.feature-slider__video {
+  filter: grayscale(1) brightness(0.72);
+}

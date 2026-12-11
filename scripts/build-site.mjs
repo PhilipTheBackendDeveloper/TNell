@@ -94,7 +94,7 @@ for (const [filename, html] of Object.entries(pages)) {
   }
 
   // Validate local src/href attributes
-  const refRegex = /(?:src|href|srcset)="([^"]+)"/g;
+  const refRegex = /(?:src|href|srcset|data-video-src)="([^"]+)"/g;
   let m;
   while ((m = refRegex.exec(html)) !== null) {
     const rawRef = m[1].split(',')[0].trim().split(' ')[0];

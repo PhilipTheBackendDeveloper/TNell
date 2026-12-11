@@ -217,6 +217,26 @@ try {
     await page.goto(`${BASE_URL}/index.html`, { waitUntil: 'networkidle0' });
     await page.waitForSelector('[data-page-loader]', { hidden: true, timeout: 6000 }).catch(() => {});
     await new Promise((r) => setTimeout(r, 500));
+    const heroBounds = await page.evaluate(() => {
+      const bounds = (selector) => {
+        const rect = document.querySelector(selector).getBoundingClientRect();
+        return { top: rect.top, bottom: rect.bottom };
+      };
+      return {
+        masthead: bounds('.site-masthead'),
+        hero: bounds('.feature-slider'),
+        title: bounds('.feature-slider__title'),
+        actions: bounds('.tnell-hero-actions'),
+        dock: bounds('.tnell-mobile-dock'),
+        videoSource: document.querySelector('[data-feature-video]')?.dataset.videoSrc,
+        videoFilter: getComputedStyle(document.querySelector('[data-feature-video]')).filter
+      };
+    });
+    assert(heroBounds.title.top >= heroBounds.masthead.bottom, 'Mobile hero title overlaps the masthead');
+    assert(heroBounds.actions.bottom <= heroBounds.hero.bottom, 'Mobile hero actions overflow the hero');
+    assert(heroBounds.actions.bottom <= heroBounds.dock.top, 'Mobile hero actions are obscured by the action dock');
+    assert(heroBounds.videoSource === 'assets/video/hero-background.mp4', 'Homepage hero video source is missing');
+    assert(heroBounds.videoFilter.includes('grayscale(1)'), `Hero video is not grayscale: ${heroBounds.videoFilter}`);
     await page.screenshot({ path: `${SCREENSHOT_DIR}/index-mobile.png`, fullPage: false });
     report.screenshots.push('index-mobile.png');
 

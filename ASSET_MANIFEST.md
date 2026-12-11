@@ -9,6 +9,7 @@
 | `assets/img/favicons/favicon.ico` | ICO Fallback | Retained Template ICO (replace with official TNell ICO) | Legacy favicon fallback |
 | `assets/img/brand/tnell-og-share.jpg` | JPEG (`1200×630`) | Illustrative Concept Share Image | Open Graph & Twitter/X preview card |
 | `assets/img/symbols.svg` | SVG Icon Sprite | Retained UI Icons | Search, cross, expand, chevron icons |
+| `assets/video/hero-background.mp4` | MP4 (`1920×1080`, 23.9s) | User-supplied video | Homepage hero background, displayed in black and white |
 
 > **Disclosure:** Official TNell vector logo files (SVG/AI/EPS) were not supplied in this repository. The geometric miter mark + `TNELL WALL FRAMES` wordmark is a temporary preview system and must be swapped for client-approved brand files prior to public launch.
 
@@ -31,6 +32,16 @@ All customer-facing Artwork Johnston demo images (`artworks/`, `about/`, `featur
 | `detail-abstract-mount.webp` / `-768.webp` | `1152×864` / `768×576` | 74 KB / 32 KB | Derived Detail Crop | Studio Monochrome & Typography Set, Motivational Case Study |
 | `detail-family-frames.webp` / `-768.webp` | `1152×864` / `768×576` | 87 KB / 42 KB | Derived Detail Crop | Lux Glossy Signature Series, Journal Gallery Planning Guide |
 | `about-staircase-portrait.webp` | `1000×1200` | 54 KB | Derived Vertical Crop | About Page & Craftsmanship Editorial Portrait |
+| `supplied-living-room.webp` / `-768.webp` | `1600×900` / `768×432` | 144 KB / 40 KB | User-supplied illustrative concept | Homepage Hero Slide 01 |
+| `supplied-wedding-staircase.webp` / `-768.webp` | `1448×1086` / `768×576` | 192 KB / 64 KB | User-supplied illustrative concept | Homepage Hero Slide 02, Wedding Collection |
+| `supplied-office-gallery.webp` / `-768.webp` | `1448×1086` / `768×576` | 148 KB / 56 KB | User-supplied illustrative concept | Homepage Hero Slide 03, Corporate Solutions |
+| `supplied-installation.webp` | `1448×1086` | 160 KB | User-supplied illustrative concept | Professional Installation page |
+| `supplied-family-portrait.webp` / `-768.webp` | `1254×1254` / `768×768` | 96 KB / 40 KB | User-supplied illustrative concept | Lux Glossy collection category |
+| `supplied-abstract-art.webp` / `-768.webp` | `1254×1254` / `768×768` | 128 KB / 48 KB | User-supplied illustrative concept | Abstract collection and project imagery |
+| `supplied-frame-detail.webp` / `-768.webp` | `1254×1254` / `768×768` | 116 KB / 40 KB | User-supplied illustrative concept | Custom Framing page |
+| `supplied-family-gallery.webp` / `-768.webp` | `1448×1086` / `768×576` | 176 KB / 60 KB | User-supplied illustrative concept | Family collection and project imagery |
+| `supplied-dining-room.webp` | `1448×1086` | 192 KB | User-supplied illustrative concept | Paper Art collection category |
+| `supplied-consultant.webp` | `1448×1086` | 104 KB | User-supplied illustrative concept | About TNell / Family Portrait Framing |
 
 *Original JPEG masters are stored separately in `assets/img/tnell/masters/`.*
 

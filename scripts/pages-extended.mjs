@@ -613,7 +613,7 @@ export function buildExtendedPages(data) {
       lead: 'Bespoke multi-frame wall layouts for living rooms, staircases, dining rooms, bedrooms, and hallways in Accra.',
       ctaLabel: 'Browse 6-piece & 15-piece sets',
       ctaHref: 'collections.html?collection=gallery-wall-sets',
-      image: 'assets/img/tnell/hero-family-gallery.webp',
+      image: 'assets/img/tnell/supplied-family-gallery.webp',
       alt: 'Illustrative design concept: fifteen-piece black framed family portrait grid above a cream sofa',
       bullets: [
         'Proportional layout recommendations matched to your sofa width, staircase angle, or wall span.',
@@ -634,8 +634,8 @@ export function buildExtendedPages(data) {
       lead: 'Crafted wooden picture frames in custom dimensions with matte or glossy print finishes and clean mounting options.',
       ctaLabel: 'Explore frame finishes',
       ctaHref: 'collections.html',
-      image: 'assets/img/tnell/detail-gold-geometric.webp',
-      alt: 'Illustrative design concept: wooden frame corner joinery and crisp ivory mounts',
+      image: 'assets/img/tnell/supplied-frame-detail.webp',
+      alt: 'Illustrative design concept: close-up of layered timber frame profiles and a protective acrylic glazing panel',
       bullets: [
         'Wood frame construction (frames are crafted from timber, not glass frame structures) in black, natural walnut, white, and champagne gold.',
         'Choice of matte or glossy print finishes based on room daylight and preference.',
@@ -655,8 +655,8 @@ export function buildExtendedPages(data) {
       lead: 'Site measurement visits, laser alignment, balanced reveal spacing, and secure mounting so your frames sit level the first time.',
       ctaLabel: 'See delivery & install info',
       ctaHref: 'delivery-installation.html',
-      image: 'assets/img/tnell/transform-after.webp',
-      alt: 'Illustrative design concept: professionally aligned six-piece gallery wall above a sofa',
+      image: 'assets/img/tnell/supplied-installation.webp',
+      alt: 'Illustrative design concept: installers carefully aligning a framed gallery wall',
       bullets: [
         'Optional pre-production site visits in Accra for exact wall measurements.',
         'Precision laser leveling and consistent spacing between multi-frame gallery pieces.',
@@ -676,8 +676,8 @@ export function buildExtendedPages(data) {
       lead: 'Coordinated framing, large-format artwork, and on-site installation for executive offices, property showrooms, hospitality, and developers in Ghana.',
       ctaLabel: 'Request commercial quote',
       ctaHref: 'consultation.html',
-      image: 'assets/img/tnell/hero-corporate-showroom.webp',
-      alt: 'Illustrative design concept: executive property showroom triptych in matte black and champagne gold frames',
+      image: 'assets/img/tnell/supplied-office-gallery.webp',
+      alt: 'Illustrative design concept: coordinated framed gallery wall in a warm executive office',
       bullets: [
         'Large-format statement triptychs and coordinated room-by-room framing schedules.',
         'Suitable for executive suites, boardrooms, show homes, and recreation spaces.',
